@@ -1,0 +1,14 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: app-ingress
+  namespace: micro-task-app
+  annotations:
+    kubernetes.io/ingress.class: "gce"
+    kubernetes.io/ingress.global-static-ip-name: "micro-task-ip"
+spec:
+  defaultBackend:
+    service:
+      name: frontend
+      port:
+        number: 80

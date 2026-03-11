@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: micro-task-app
+data:
+  CORS_ORIGINS: "https://tu-dominio.com"
+  JWT_EXPIRY_HOURS: "24"
